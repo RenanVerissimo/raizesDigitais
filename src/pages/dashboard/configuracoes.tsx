@@ -12,7 +12,7 @@ import { TextInput } from "react-native";
 
 
 export default function Configuracoes() {
-    
+
     const insets = useSafeAreaInsets();
     const [excluirConta, setExcluirConta] = useState(false);
     const [confirmExcluir, setConfirmExcluir] = useState(false);
@@ -138,31 +138,45 @@ export default function Configuracoes() {
                     </View>
                 </LinearGradient>
                 <View style={{ marginTop: 200, justifyContent: "space-between", flex: 1, alignItems: "center", gap: 20 }}>
-                    <TouchableOpacity 
-                    onPress={() => navigation.navigate("termo_de_uso")}
-                    style={{
-                        width: 200,
-                        height: 50,
-                        borderWidth: 1,
-                        alignItems: "center",
-                        borderRadius: 14,
-                        justifyContent: "center",
-                        backgroundColor: "#4a90e2"
-                    }}>
+                    <TouchableOpacity
+                        onPress={() => navigation.navigate("config_sinc_auto")}
+                        style={{
+                            width: 200,
+                            height: 50,
+                            borderWidth: 1,
+                            alignItems: "center",
+                            borderRadius: 14,
+                            justifyContent: "center",
+                            backgroundColor: "#4a90e2"
+                        }}>
+                        <Text style={{ textAlign: "center" }}>Sincronizaçoes de Tarefas Offline</Text>
+
+                    </TouchableOpacity>
+                    <TouchableOpacity
+                        onPress={() => navigation.navigate("termo_de_uso")}
+                        style={{
+                            width: 200,
+                            height: 50,
+                            borderWidth: 1,
+                            alignItems: "center",
+                            borderRadius: 14,
+                            justifyContent: "center",
+                            backgroundColor: "#4a90e2"
+                        }}>
                         <Text style={{ textAlign: "center" }}>Termos de Uso</Text>
 
                     </TouchableOpacity>
                     <TouchableOpacity
-                    onPress={() => navigation.navigate("politica_de_privacidade")}
-                     style={{
-                        width: 200,
-                        height: 50,
-                        borderWidth: 1,
-                        alignItems: "center",
-                        borderRadius: 14,
-                        justifyContent: "center",
-                        backgroundColor: "#4a90e2"
-                    }}>
+                        onPress={() => navigation.navigate("politica_de_privacidade")}
+                        style={{
+                            width: 200,
+                            height: 50,
+                            borderWidth: 1,
+                            alignItems: "center",
+                            borderRadius: 14,
+                            justifyContent: "center",
+                            backgroundColor: "#4a90e2"
+                        }}>
                         <Text style={{ textAlign: "center" }}>Politica de Privacidade</Text>
                     </TouchableOpacity>
                     <TouchableOpacity
@@ -397,7 +411,7 @@ export default function Configuracoes() {
                                             style={{
                                                 flex: 1,
                                                 paddingHorizontal: 12,
-                                  
+
                                             }}
                                         />
 

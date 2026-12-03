@@ -49,6 +49,7 @@ import EditarFinanciamento from "./src/pages/financeiro/editar_financiamento";
 import PoliticaPrivacidade from "./src/pages/login/politica_de_privacidade";
 import TermoDeUso from "./src/pages/login/termo_de_uso";
 import Configuracoes from "./src/pages/dashboard/configuracoes";
+import configSincronizarAuto from "./src/pages/dashboard/configSincronizarAuto";
 
 
 
@@ -124,6 +125,7 @@ export default function App() {
                     <Stack.Screen name="termo_de_uso" component={TermoDeUso} />
                     <Stack.Screen name="politica_de_privacidade" component={PoliticaPrivacidade} />
                     <Stack.Screen name="configuracoes" component={Configuracoes} />
+                    <Stack.Screen name="config_sinc_auto" component={configSincronizarAuto} />
 
 
                 </Stack.Navigator>

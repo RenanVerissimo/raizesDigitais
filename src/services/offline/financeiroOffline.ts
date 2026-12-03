@@ -1,21 +1,8 @@
-import type { Compra } from "../../interfaces/interfaces";
+import type { Compra, ReceitaOfflineDados } from "../../interfaces/interfaces";
 import { adicionarTarefaOffline } from "./sincronizacaoOffline";
 
 export type CompraOfflineDados = Omit<Compra, "id" | "precoTotal">;
 
-export type ReceitaOfflineDados = {
-    tipoReceita?: "leite" | "animal";
-    data: string;
-    litros?: number;
-    precoPorLitro?: number;
-    animalId?: number | null;
-    animalNome?: string | null;
-    animalIdentificador?: string | null;
-    animalPeso?: number | null;
-    valorAnimal?: number | null;
-    comprador: string;
-    observacoes?: string | null;
-};
 
 async function salvarRegistroFinanceiroOffline(
     usuarioId: number,

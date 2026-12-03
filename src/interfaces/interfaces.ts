@@ -139,3 +139,17 @@ export interface Financiamento {
     descontoQuitacao?: number | null;
     dataQuitacao?: string | null;
 }
+
+export type ReceitaOfflineDados = {
+    tipoReceita?: "leite" | "animal";
+    data: string;
+    litros?: number;
+    precoPorLitro?: number;
+    animalId?: number | null;
+    animalNome?: string | null;
+    animalIdentificador?: string | null;
+    animalPeso?: number | null;
+    valorAnimal?: number | null;
+    comprador: string;
+    observacoes?: string | null;
+};
