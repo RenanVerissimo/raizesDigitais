@@ -149,7 +149,7 @@ export default function Configuracoes() {
                             justifyContent: "center",
                             backgroundColor: "#4a90e2"
                         }}>
-                        <Text style={{ textAlign: "center" }}>Sincronizaçoes de Tarefas Offlin</Text>
+                        <Text style={{ textAlign: "center" }}>Sincronizaçoes de Tarefas Offline</Text>
 
                     </TouchableOpacity>
                     <TouchableOpacity
