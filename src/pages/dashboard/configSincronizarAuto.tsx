@@ -1,9 +1,12 @@
 import React, { useState } from "react";
-import { StatusBar, StyleSheet, View } from "react-native";
+import { StatusBar, StyleSheet, TouchableOpacity, View } from "react-native";
+import { Feather } from "@expo/vector-icons";
+import { useNavigation } from "@react-navigation/native";
 import { Card, MD3LightTheme, PaperProvider, Switch, Text } from "react-native-paper";
 import { SafeAreaView } from "react-native-safe-area-context";
 
 export default function ConfigSincronizarAuto() {
+    const navigation = useNavigation();
     const [automatico, setAutomatico] = useState(false);
 
     return (
@@ -11,7 +14,17 @@ export default function ConfigSincronizarAuto() {
             <SafeAreaView style={styles.container}>
                 <StatusBar barStyle="dark-content" />
                 <View style={styles.content}>
-                    <Text style={styles.title}>Sincronização</Text>
+                    <View style={styles.header}>
+                        <TouchableOpacity
+                            onPress={() => navigation.goBack()}
+                            accessibilityRole="button"
+                            accessibilityLabel="Voltar"
+                            style={styles.backButton}
+                        >
+                            <Feather name="arrow-left" size={24} color="#1e293b" />
+                        </TouchableOpacity>
+                        <Text style={styles.title}>Sincronização</Text>
+                    </View>
                     <Text style={styles.description}>
                         Escolha como deseja sincronizar os registros realizados no modo offline.
                     </Text>
@@ -55,13 +68,32 @@ const styles = StyleSheet.create({
         paddingHorizontal: 24,
         paddingTop: 32,
     },
+    header: {
+        flexDirection: "row",
+        alignItems: "center",
+        minHeight: 44,
+        paddingHorizontal: 48,
+        marginBottom: 10,
+    },
+    backButton: {
+        position: "absolute",
+        left: 0,
+        top: 0,
+        bottom: 0,
+        minWidth: 44,
+        minHeight: 44,
+        alignItems: "center",
+        justifyContent: "center",
+    },
     title: {
+        flex: 1,
+        textAlign: "center",
         fontSize: 24,
         fontWeight: "700",
         color: "#1e293b",
-        marginBottom: 10,
     },
     description: {
+        textAlign: "center",
         fontSize: 15,
         lineHeight: 23,
         color: "#64748b",
@@ -73,22 +105,23 @@ const styles = StyleSheet.create({
         borderColor: "#e2e8f0",
     },
     cardContent: {
-        flexDirection: "row",
         alignItems: "center",
         gap: 16,
         paddingHorizontal: 20,
         paddingVertical: 20,
     },
     labelContainer: {
-        flex: 1,
+        width: "100%",
     },
     label: {
+        textAlign: "center",
         fontSize: 16,
         fontWeight: "600",
         lineHeight: 23,
         color: "#1e293b",
     },
     status: {
+        textAlign: "center",
         marginTop: 4,
         fontSize: 13,
         fontWeight: "500",
